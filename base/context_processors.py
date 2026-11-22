@@ -218,6 +218,8 @@ urlpatterns.append(
 
 
 def white_labelling_company(request):
+    app_name = getattr(settings, "APP_NAME", "EYESITE")
+    app_tagline = getattr(settings, "APP_TAGLINE", "")
     white_labelling = getattr(settings, "WHITE_LABELLING", False)
     if white_labelling:
         hq = Company.objects.filter(hq=True).last()
@@ -231,13 +233,17 @@ def white_labelling_company(request):
             company = hq
 
         return {
-            "white_label_company_name": company.company if company else "Horilla",
+            "white_label_company_name": company.company if company else app_name,
             "white_label_company": company,
+            "app_name": app_name,
+            "app_tagline": app_tagline,
         }
     else:
         return {
-            "white_label_company_name": "Horilla",
+            "white_label_company_name": app_name,
             "white_label_company": None,
+            "app_name": app_name,
+            "app_tagline": app_tagline,
         }
 
 

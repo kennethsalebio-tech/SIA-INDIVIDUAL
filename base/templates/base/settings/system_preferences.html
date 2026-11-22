@@ -89,9 +89,12 @@
             <div class="flex items-center justify-between flex-wrap gap-3">
                 <div>
                     <p class="text-sm text-[#333]">
-                        {% trans "Horilla HR" %}
+                        {{ white_label_company_name }}
                         <span class="font-semibold select-text">{{ horilla_version }}</span>
                     </p>
+                    {% if app_tagline %}
+                        <p class="text-xs text-[#333] mt-1">{{ app_tagline }}</p>
+                    {% endif %}
                     <p class="text-xs text-gray-500 mt-1">
                         {% trans "Quote this version when reporting a problem." %}
                     </p>

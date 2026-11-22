@@ -449,6 +449,14 @@ DJANGO_NOTIFICATIONS_CONFIG = {
 # HORILLA-SPECIFIC SETTINGS
 # ========================================
 WHITE_LABELLING = False
+# Product identity -- single source of truth for the system name and tagline
+# used in page titles, the login screen, the sidebar and the About panel.
+# With WHITE_LABELLING = True the selected Company name still takes priority.
+APP_NAME = env("APP_NAME", default="EYESITE")
+APP_TAGLINE = env(
+    "APP_TAGLINE",
+    default="Integrated Enterprise Management System for IT Equipment",
+)
 NESTED_SUBORDINATE_VISIBILITY = False
 TWO_FACTORS_AUTHENTICATION = False
 # When True, /ready/ returns 503 until run_scheduler has registered jobs.
