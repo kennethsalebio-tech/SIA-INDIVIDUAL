@@ -218,7 +218,7 @@ urlpatterns.append(
 
 
 def white_labelling_company(request):
-    app_name = getattr(settings, "APP_NAME", "EYESITE")
+    app_name = getattr(settings, "APP_NAME", "SIA HRIS")
     app_tagline = getattr(settings, "APP_TAGLINE", "")
     white_labelling = getattr(settings, "WHITE_LABELLING", False)
     if white_labelling:

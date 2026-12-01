@@ -1,7 +1,7 @@
 {
-    "name": "EYESITE",
-    "short_name": "EYESITE",
-    "description": "Integrated Enterprise Management System for IT Equipment",
+    "name": "SIA HRIS",
+    "short_name": "SIA HRIS",
+    "description": "Human Resource Information System for employees, attendance, leave, payroll and recruitment",
     "start_url": "/",
     "display": "standalone",
     "background_color": "orangered",
